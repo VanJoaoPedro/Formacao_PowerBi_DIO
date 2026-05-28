@@ -41,7 +41,7 @@ O objetivo foi praticar os primeiros passos com análise de dados, criação de 
 ## Dashboard 1
 
 <p align="center">
-  <img src="./imagens/dashboard-1.png" alt="Dashboard 1" width="800">
+  <img src="https://github.com/VanJoaoPedro/Formacao_PowerBi_DIO/blob/main/Capitulo01/imagens/Produto%20e%20Seguimento.png" alt="Dashboard 1" width="800">
 </p>
 
 ---
@@ -49,7 +49,7 @@ O objetivo foi praticar os primeiros passos com análise de dados, criação de 
 ## Dashboard 2
 
 <p align="center">
-  <img src="./imagens/dashboard-2.png" alt="Dashboard 2" width="800">
+  <img src="https://github.com/VanJoaoPedro/Formacao_PowerBi_DIO/blob/main/Capitulo01/imagens/Pais%20e%20Lucro.png" alt="Dashboard 2" width="800">
 </p>
 
 ---
@@ -57,7 +57,7 @@ O objetivo foi praticar os primeiros passos com análise de dados, criação de 
 ## Dashboard 3
 
 <p align="center">
-  <img src="./imagens/dashboard-3.png" alt="Dashboard 3" width="800">
+  <img src="https://github.com/VanJoaoPedro/Formacao_PowerBi_DIO/blob/main/Capitulo01/imagens/Pais%20e%20seguimento.png" alt="Dashboard 3" width="800">
 </p>
 
 ---
